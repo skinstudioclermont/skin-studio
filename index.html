@@ -145,3 +145,14 @@ function mount(){const found=document.querySelector('.home');if(!found){if(canva
 mount();new MutationObserver(mount).observe(page,{childList:true,subtree:true});})();</script>
 
 <style>body:has(.home)>header small{color:#65594b!important}body:has(.home) .institute-copy .eyebrow,body:has(.home) .skincare .eyebrow,body:has(.home) .booking-note .eyebrow,body:has(.home) .faq>.eyebrow{color:#655440!important}body:has(.home) .feature-kicker{color:#625544!important}body:has(.home) .institute-copy>p:not(.feature-kicker):not(.signature),body:has(.home) .skincare-intro p,body:has(.home) .booking-note>p:not(.eyebrow),body:has(.home) .faq details p{color:#50483f!important}body:has(.home) .signature{color:#6e5d49!important}body:has(.home) .skincare-card figcaption small{color:#554b42!important}</style>
+
+
+<style>
+/* En-tête harmonisé du parcours de réservation, sans modifier son contenu */
+body:not(:has(.home))>header.site-header .brand-link{display:block;color:#fff8f1;text-decoration:none}
+body:not(:has(.home))>header.site-header .brand-link .brand{display:block;color:inherit;font:400 clamp(22px,6vw,27px)/1 Georgia,'Times New Roman',serif;letter-spacing:.07em}
+body:not(:has(.home))>header.site-header .brand-link small{color:#dfcfc2;text-decoration:none}
+body:not(:has(.home))>header.site-header nav .nav-cta{box-sizing:border-box;display:inline-flex!important;align-items:center;justify-content:center;min-height:52px;padding:8px 12px!important;border:1px solid #dfc9b4!important;border-radius:4px!important;background:transparent!important;color:#fff8f1!important;font:400 15px/1.2 Georgia,'Times New Roman',serif!important;letter-spacing:.03em!important;text-align:center;text-decoration:none!important;text-transform:uppercase;white-space:normal;box-shadow:none}
+body:not(:has(.home))>header.site-header nav .nav-cta:hover{background:#dfc9b4!important;color:#492b1d!important}
+@media(max-width:680px){body:not(:has(.home))>header.site-header{gap:10px;padding:14px 18px}body:not(:has(.home))>header.site-header nav{gap:7px}body:not(:has(.home))>header.site-header nav .nav-cta{min-height:46px;padding:7px 9px!important;font-size:13px!important;letter-spacing:.02em!important}}
+</style>
